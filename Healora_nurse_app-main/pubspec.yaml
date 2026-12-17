@@ -1,0 +1,70 @@
+name: healora
+description: A healthcare management app for nurses.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  http: ^0.13.5
+  shared_preferences: ^2.0.15
+  provider: ^6.0.5
+  intl: ^0.17.0
+  path_provider: ^2.1.0
+  http_parser: ^4.0.2
+  flutter_secure_storage: ^8.0.0
+  cached_network_image: ^3.2.3
+  flutter_svg: ^2.0.7
+  fl_chart: ^0.63.0
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  url_launcher: ^6.1.7
+  flutter_local_notifications: ^17.2.3 
+  # permission_handler: ^10.4.3
+  #permission_handler: ^10.4.5
+  #permission_handler: ^12.0.2
+  # permission_handler: 
+  #   git:
+  #     url: https://github.com/baseflow/flutter-permission-handler.git
+  #     ref: main
+  # file_picker: ^5.2.5
+  flutter_dotenv: ^5.1.0
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.0.4
+  path: ^1.8.3
+  share_plus: ^7.2.1
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.2
+
+flutter:
+  uses-material-design: true
+  
+  # Comment out assets that don't exist yet
+  # You can uncomment these once you've created the directories and added the files
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - .env
+  
+  # Comment out fonts that don't exist yet
+  # You can uncomment these once you've added the font files
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
